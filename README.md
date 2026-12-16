@@ -9,11 +9,12 @@
 |項目|内容|
 |---|---|
 |名前|おくの|
-|経験職種|中小規模Web開発（`TypeScript`）|
-|領域|フロントエンドFE, バックエンドBE, クラウドインフラ|
+|職種|中小規模Web開発（`TypeScript`）|
 |実務年数|1年8ヶ月|
-|技術スタック|![Skill Icons](https://skills.syvixor.com/api/icons?i=html,tailwindcss,typescript,reactjs,tanstack,nextjs,shadcnui,reacthookform,zod,nodejs,hono,drizzle,prisma,betterauth,java,spring,junit5,openapi,graphql,postgresql,neon,supabase,cloudflare,amplify,amazonwebservices,docker,github,githubactions,zshell,opencode,zed,cursor,figma&perline=11&radius=40)|
-|プロダクト例|- 自社Webサイト用RAGチャットボット<br>- タスク管理＆通知社内システム<br>- 建設業者CRM兼案件仲介Webサービス<br>- トランクルーム検索予約サービス保守|
+|担当工程|詳細仕様検討、技術選定、各種設計、実装、公開、保守など全般|
+|実装領域|フロントエンドFE, バックエンドBE, クラウドインフラ, その他|
+|技術スタック例|![Skill Icons](https://skills.syvixor.com/api/icons?i=html,tailwindcss,typescript,reactjs,tanstack,nextjs,shadcnui,nodejs,hono,drizzle,prisma,betterauth,java,spring,openapi,graphql,postgresql,supabase,cloudflare,amazonwebservices,docker,github,githubactions,zshell,opencode,zed,cursor&perline=9&radius=40)|
+|担当プロダクト例|- 自社Webサイト用RAGチャットボット<br>- タスク管理＆通知社内システム<br>- 建設業者CRM兼案件仲介Webサービス<br>- トランクルーム検索予約サービス保守|
 |職務経歴書URL|[github.com/ok200ok](https://github.com/ok200ok)|
 |16タイプ|INTP論理学者|
 
@@ -24,10 +25,6 @@
 |2026年9月|AWS認定 SAA|
 |2026年5月|IPA 基本情報技術者試験|
 |2021年|証券アナリスト1次試験、証券外務員一種など金融系|
-
-### アカウント
-
-- [Github](https://github.com/ok200ok)
 
 ## 職務要約
 
