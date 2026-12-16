@@ -105,7 +105,7 @@
 
 ### その他 / DevOps
 
-`ESLint`, `Prettier`, `Biome`, `Pnpm`, `Husky`, `Turborepo`, `Github Actions/Projects/Pages`, `Docker`, `Testcontainers`, `OpenAPI/SwaggerUI`, `GraphQL(Apollo/Codegen)`
+`Github Actions/Projects/Pages`, `Docker`, `Testcontainers`, `OpenAPI/SwaggerUI`, `GraphQL(Apollo/Codegen)`, `ESLint`, `Prettier`, `Biome`, `Turborepo`
 
 ### クラウドインフラ（PaaS / AWS）
 
@@ -115,7 +115,7 @@
 
 ### ツール（MacOS）
 
-`Zsh`, `Mise`, `Ghostty`, `OpenCode`, `Github Copilot`, `Zed`, `Cursor`, `VSCode`, `Notion`, `Slack`, `MicroCMS`, `Figma`, `Raycast`
+`Zsh`, `Mise`, `Ghostty`, `OpenCode`, `Github Copilot`, `Zed`, `Cursor`, `VSCode`, `Notion`, `Slack`, `MicroCMS`, `Figma`
 
 </details>
 
@@ -164,7 +164,7 @@
 
 - Spring基本概念（依存性注入、AOP、MVCモデルなど）
 - Webの仕組みとHTTP
-- `Spring Web/MyBatisORM/Thymeleaf/Security` など各種モジュール
+- `Spring`各種モジュール（`Web/MyBatisORM/Thymeleaf/Security`）
 - 個人プロジェクト（[tdd-openapi-spring](https://github.com/ok200ok#%E3%83%8F%E3%83%B3%E3%82%BA%E3%82%AA%E3%83%B3%E5%AD%A6%E7%BF%92)）
 
 </details>
