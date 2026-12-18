@@ -277,7 +277,7 @@
 |---|---|---|
 |RAG機構本体の学習・実装コストが高い|比較調査、フルマネ`Bedrock KnowledgeBase`の採用|工数削減、他サイトへの複製展開性向上、属人リスク低減|
 |RAG応答を安定させるには（日本語のみで回答など）|`Bedrock Agent`を追加導入してより強制力のある指示やテンプレ編集、その試行錯誤|応答の大幅な改善（導入前後で同じ質問などして検証）|
-|RAG関連コストが見えないと不安|関連料金を毎日Slackに通知、S3に保存するCRON処理を`Lambda`で構築|運用安全性向上|
+|RAG関連コストが見えないと不安|関連料金を毎日Slackに通知、S3に保存するCRON処理を`Lambda`で構築|運用性向上|
 |機能的なチャットUIの迅速な構築と、各サイトデザイン再現の柔軟性を両立させるには|ヘッドレスUIライブラリ + 自作CSSの実装|機能系・状態管理系のFE工数大幅削減、他サイトへの複製展開性向上|
 |非エンジニアも運用に参加可能にするには|AWSコンソール上の操作を含めた、全ステップ詳細に解説したドキュメントの作成|エンジニアチームの負担軽減、継続保守性向上|
 
@@ -445,9 +445,9 @@
 <details>
   <summary><h4>1-ex. その他並行業務</h4></summary>
 
-##### 既存開発案件の引継ぎ保守【2025/10 - 2026/02】
+##### 既存開発案件の引き継ぎ保守【2025/10 - 2026/02】
 
-リリースから既に1年弱経過したトランクルーム予約サイト案件を引継ぎ、**バグ発見と修正、社内・先方確認フローの改善、定型保守作業など**を行いました。上記案件1-1と同時期に開始したFEのみ受託開発案件です（BE実装は外注）
+リリースから既に1年弱経過したトランクルーム予約サイト案件を引き継ぎ、**バグ発見と修正、社内・先方確認フローの改善、定型保守作業など**を行いました。上記案件1-1と同時期に開始したFEのみ受託開発案件です（BE実装は外注）
 
 ###### 重大バグ発見と修正
 
@@ -463,10 +463,10 @@
 
 <h5 id="HP制作案件ごとにPaaSインフラとDNSの管理">HP制作案件ごとにPaaSインフラとDNSの管理【2025/06 - 2026/01】</h5>
 
-**社内のHP制作案件ごとにホスト先PaaS（`Cloudflare Pages`）とDNS管理**を担当しました（7件ほど）。ドメイン名やメールサーバーは別の大手レンタルサーバー管理のため、やや複雑になりがちな要件をヒアリングし、慎重に各種DNSレコード設定を行いました。
+**社内のHP制作案件ごとにホスト先PaaS（`Cloudflare Pages`）とDNS管理**を担当しました（10件弱）。ドメイン名やメールサーバーは別の大手レンタルサーバー管理のため、やや複雑になりがちな要件をヒアリングし、慎重に各種DNSレコード設定を行いました。
 
 1. Cloudflareインスタンス作成、Github接続
-2. 社長からドメイン関連要件をヒアリング
+2. ドメイン関連要件をヒアリング
 3. 各種DNSレコード設定
 4. Pages側リダイレクトルール設定（`www`省略, `https`強制など）
 5. 自動ビルドするプレビュー環境URLの認証設定など（`Cloudflare Access`）
@@ -474,7 +474,7 @@
 
 ##### 技術記事投稿
 
-いずれも筆者のような駆け出しWeb開発者向けに執筆しました。
+いずれも筆者のようなジュニアWeb開発者向けに執筆しました。
 
 1. カスタムドメイン入門
 2. `Context7 MCP`と`Cursor`エディタ紹介
@@ -494,7 +494,7 @@
 
 |リポジトリ名・使用技術|概要・機能|注力・備考|
 |---|---|---|
-|[tdd-openapi-spring](https://github.com/ok200ok/tdd-openapi-spring) <br><br>`Mise`, `Java21`, `Gradle`, `Spring Framework(Web/DataJPA/Validation/Security etc)`, `PostgreSQL`, `Docker Compose`, `SwaggerUI`, `Javadoc`, `JUnit5`, `Mockito`, `Testcontainers`, `Github Actions/Pages`, `OpenCode`, `Github Copilot` etc.|`Java/Spring`での基礎的なバックエンドAPI開発を、**丁寧に実践する**ための課外プロジェクトです <br><br>主な学習成果や機能：<br>- [テスト駆動開発](https://github.com/ok200ok/tdd-openapi-spring#%E3%82%BF%E3%82%B9%E3%82%AF%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9)（仕様→ケース策定→RED確認→GREEN実装）<br>- 分離環境での単体・結合テスト（[全110件](https://github.com/ok200ok/tdd-openapi-spring/blob/main/docs/test-case-catalog.md)）<br>- AI駆動開発とその制御<br>- レイヤードアーキテクチャ<br>- 基本的な[REST API設計](https://github.com/ok200ok/tdd-openapi-spring/blob/main/docs/api-design.md)<br>- コードファーストOpenAPI（`SwaggerUI` APIサイトの自動生成）<br>- [テーブル設計とJPA仕様のマッピング](https://github.com/ok200ok/tdd-openapi-spring/blob/main/docs/data-modeling.md)<br>- [パスワード認証（JWT）と認可設計](https://github.com/ok200ok/tdd-openapi-spring/blob/main/docs/authentication-design.md)<br>- テスト実行CI、<br>- [`Javadoc`デプロイ](https://ok200ok.github.io/tdd-openapi-spring/)CD、<br>- `Mise`による[開発環境セットアップ](https://github.com/ok200ok/tdd-openapi-spring#-%E8%B5%B7%E5%8B%95%E6%96%B9%E6%B3%95)など|初めての言語・FW・ライブラリ・ツールを例の如く挑戦的に採用し、かつ初めてテスト駆動開発も実践してみました。<br>特に自動テストに関する用語・ライブラリ・運用方法、またレイヤードアーキテクチャなど言語に依存しない知見を実践の中で学べました。<br>またAI駆動開発をやってみた感想は、開発サイクルでAIエージェントに実装を任せつつも**認知を維持し続けるべき箇所**、**達成条件の妥当さ**が肝になってくるような印象を持ちました。<br><br>全体的に学習コストが常に高く大変だった分、得られた経験値もかなり大きく、今後個人的に取り組むべき技術分野もよりクリアになりました。
+|[tdd-openapi-spring](https://github.com/ok200ok/tdd-openapi-spring) <br><br>`Mise`, `Java21`, `Gradle`, `Spring Framework(Web/DataJPA/Validation/Security etc)`, `PostgreSQL`, `Docker Compose`, `SwaggerUI`, `Javadoc`, `JUnit5`, `Mockito`, `Testcontainers`, `Github Actions/Pages`, `OpenCode`, `Github Copilot` etc.|`Java/Spring`での簡易なバックエンドAPI開発を通して、**新たな技術を丁寧に学び、実践する**ための課外プロジェクトです <br><br>主な学習成果や機能：<br>- [テスト駆動開発](https://github.com/ok200ok/tdd-openapi-spring#%E3%82%BF%E3%82%B9%E3%82%AF%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9)（仕様合意→ケース策定→RED確認→GREEN実装）<br>- 分離環境での単体・結合テスト（[全110件](https://github.com/ok200ok/tdd-openapi-spring/blob/main/docs/test-case-catalog.md)）<br>- AI駆動開発とその制御<br>- レイヤードアーキテクチャ<br>- 基本的な[REST API設計](https://github.com/ok200ok/tdd-openapi-spring/blob/main/docs/api-design.md)<br>- コードファーストOpenAPI（`SwaggerUI` APIサイトの自動生成）<br>- [テーブル設計とJPA仕様のマッピング](https://github.com/ok200ok/tdd-openapi-spring/blob/main/docs/data-modeling.md)<br>- [パスワード認証（JWT）と認可設計](https://github.com/ok200ok/tdd-openapi-spring/blob/main/docs/authentication-design.md)<br>- テスト実行CI、<br>- [`Javadoc`公開](https://ok200ok.github.io/tdd-openapi-spring/)CD、<br>- `Mise`による[開発環境セットアップ](https://github.com/ok200ok/tdd-openapi-spring#-%E8%B5%B7%E5%8B%95%E6%96%B9%E6%B3%95)など|初めての言語・FW・ライブラリ・ツールを例の如く挑戦的に採用し、かつ初めてテスト駆動開発も実践してみました。<br>特に自動テストに関する用語・ライブラリ・運用方法、またレイヤードアーキテクチャなど言語に依存しない知見を実践の中で学べました。<br>またAI駆動開発？をやってみた感想は、開発サイクル内で実装を任せつつも**認知を維持し続けるべき要素とは**、**達成条件の妥当さ**などが肝になる印象を持ちました（まだまだ曖昧です）。<br><br>全体的に学習コストが高かったですが、今後個人的に取り組むべき技術トピックへの示唆も得られました（2026年末現在、[Lauren Tan氏のPstack](https://www.youtube.com/watch?v=O_zcc6Xl12g)の学習を開始）。
 |[full-tanstack-starter](https://github.com/ok200ok/full-tanstack-starter) <br><br>`TypeScript`, `React19`, `Vite`, `TanStack Start/Router/Query/Form`, `TailwindCSS`, `Shadcn/ui`, `Zod`, `DrizzleORM`, `BetterAuth`, `Docker`, `NeonDB`, `Netlify`, `GithubActions` etc.|メインのReactメタフレームワークを`Next.js`から`TanStack`へ移行する計画の集大成として作成した自分用Webアプリテンプレです。**使用技術の学習と実装、アーキテクチャや実装方針の熟考、明文化**などに半年かけて挑戦しました<br><br>主な機能：<br>- 初期RDBスキーマとORM設定<br>- ソーシャルログイン、パスワード認証<br>- アプリ本体とDBの即デプロイ設定<br>- 自動マイグレーションとホスト先PaaS自動ビルドのCD（ステージングと本番の2環境）<br>- フルレスポンシブUI<br>- ダークモード<br>- 404と例外キャッチ<br>- 各種ドキュメントなど|学習アウトプットとAIエージェント制御の練習を目的に、全てのドキュメントとコード例を手書きで作成しました<br><br>1. 常にDBスキーマを唯一の情報源（Single Source of Truth）とし、エンティティ関連の多重定義と分散を防ぐ[SSOT戦略](https://github.com/ok200ok/full-tanstack-starter/blob/main/docs/drizzle-zod-ssot.md)。具体的にはRDBスキーマからZodスキーマとTS型を自動生成して使いまわすもの<br>2. 親コンポーネントのUIレンダリングをブロックしない非同期データフェッチとキャッシュ設計、ディレクトリ設計、UI状態管理ソースとしてのクエリパラメータ活用などを定義した[`TanStack`運用戦略](https://github.com/ok200ok/full-tanstack-starter/blob/main/docs/tanstack-router.md)<br>3. `本番`, `開発統合`, `各作業`の3層ブランチ構造に連動させた各環境自動ビルド[CD戦略](https://github.com/ok200ok/full-tanstack-starter/blob/main/docs/gitflow-hosting-cd.md)<br>4. デザインシステム、アクセシビリティなどの[UI構築戦略](https://github.com/ok200ok/full-tanstack-starter/blob/main/docs/ui.md)
 |[discord-clone](https://github.com/ok200ok/discord-clone)（停止中） <br><br>`TypeScript`, `React18`, `Next.js13`, `TailwindCSS`, `Shadcn/ui`, `Motion`, `Three.js`, `Zustand`, `ReactHookForm`, `Zod`, `PrismaORM`, `Clerk`, `Socket.io`, `Livekit`, `Uploadthing`, `Docker`, `Devcontainer`, `Render` etc.|未経験転職時のポートフォリオとして作成した最初のWebアプリです<br><br>主な機能：<br>- WebSocket通信によるリアルタイムチャット（グループとDM）<br>- 画像とPDFの送信<br>- ビデオ通話<br>- コミュニティと会話チャンネルの作成・編集・削除<br>- メンバー招待・追放<br>-  ソーシャルログイン、パスワード認証<br>- フルレスポンシブUI<br>- ダークモード<br>- フォーム入力検証<br>- ランディングページなど|アプリ機能の充実はもちろん、DevOpsや細やかな開発記録など**保守性やチーム開発も意識した実践的な開発に挑戦しました**。<br>1. アプリ本体、DB、開発環境をDockerコンテナ化して再現性向上<br>2. ホスト先プラットフォームの設定をIaC化して保守性向上<br>3. 自動でDBマイグレーション、本番Dockerイメージビルド、コンテナレジストリにプッシュまで一貫するCDパイプライン<br>4. `Github Projects`上でタスクごとにバックログやIssueの作成、PR作成、確認してマージなど一人チーム開発練習<br><br>余談ですが最初から全ての記述を英語にしていたことが功を奏し、海外の同じ駆け出しエンジニア数名からとても感謝されたのは非常に嬉しい出来事でした|
 |[next13-nestjs-graphql](https://github.com/ok200ok/next13-nest-graphql) <br><br>`TypeScript`, `React18`, `Next.js13 AppRouters`, `NestJS`, `PrismaORM`, `GraphQL`, `Apollo`, `Turborepo`, `Docker`, etc.|左記FEとBEの主要フレームワーク、それらのモノレポ構成、`GraphQL`とその関連ライブラリなどを学習した際のプロジェクト（の成れ果て）|言わずもがな`GraphQL`やモノレポは、`TypeScript`単一言語による中小規模Webアプリ開発には過剰な技術。<br><br>**未熟なうちに「未知の技術を独学で学ぶ際は遠回りするリスクを伴う」** という<span id="独学のリスク">教訓</span>を得たため、のちに職業訓練校でJavaを学ぶという選択につながりました|
