@@ -1,6 +1,6 @@
 # 職務経歴書
 
-最終更新: 2026/12/18
+最終更新: 2026/12/21
 
 ## プロフィール
 
@@ -11,8 +11,8 @@
 |名前|おくの|
 |職種|中小規模Web開発（`TypeScript`）|
 |実務年数|1年8ヶ月|
-|担当工程|詳細仕様検討、技術選定、各種設計、実装、公開、保守など全般|
-|実装領域|フロントエンドFE, バックエンドBE, クラウドインフラ, その他|
+|担当工程|詳細仕様検討、技術選定、各種設計、実装、公開、保守など|
+|担当領域|フロントエンドFE, バックエンドBE, クラウドインフラ, その他|
 |技術スタック例|![Skill Icons](https://skills.syvixor.com/api/icons?i=html,tailwindcss,typescript,reactjs,tanstack,nextjs,shadcnui,nodejs,hono,drizzle,prisma,betterauth,java,spring,openapi,graphql,postgresql,supabase,cloudflare,amazonwebservices,docker,github,githubactions,zshell,opencode,zed,cursor&perline=9&radius=40)|
 |担当プロダクト例|- 自社Webサイト用RAGチャットボット<br>- タスク管理＆通知社内システム<br>- 建設業者CRM兼案件仲介Webサービス<br>- トランクルーム検索予約サービス保守|
 |職務経歴書URL|[github.com/ok200ok](https://github.com/ok200ok)|
@@ -24,7 +24,7 @@
 |---|---|
 |2026年9月|AWS認定 SAA|
 |2026年5月|IPA 基本情報技術者試験|
-|2021年|証券アナリスト1次試験、証券外務員一種など金融系|
+|2021年|証券アナリスト試験1次、証券外務員一種など金融系|
 
 ## 職務要約
 
@@ -127,7 +127,7 @@
 
 #### 受講理由
 
-1. 中規模以上プロダクトのバックエンド開発へキャリアを移行するため、IT基礎知識や技術スタックなど根本から習得し直す必要性を実務経験を通して感じていたため
+1. 中規模以上プロダクトの開発へステップアップするには、IT基礎知識や言語など根本から新たに学び直したいと実務経験を通して感じていたため
 2. 未経験独学時代に学習量が多い技術の勉強に熱中した結果、大きく回り道してしまった[教訓](#独学のリスク)があるため
 
 #### 学習内容
